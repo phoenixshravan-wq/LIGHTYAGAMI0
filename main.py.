@@ -1,0 +1,17 @@
+
+import asyncio
+from light_telegram import main as start_telegram
+
+
+if __name__ == "__main__":
+    print("==============================")
+    print(" LIGHT YAGAMI AI ASSISTANT")
+    print("==============================")
+    print("Starting personal Telegram AI...")
+
+    try:
+        asyncio.run(start_telegram())
+    except KeyboardInterrupt:
+        print("\nLight AI stopped.")
+    except Exception as error:
+        print("Startup error:", error)

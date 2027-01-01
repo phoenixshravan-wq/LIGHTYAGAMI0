@@ -1,0 +1,20 @@
+
+# Private credentials
+.env
+.env.*
+!.env.example
+
+# Telegram login session
+*.session
+*.session-journal
+
+# AI conversation memory
+light_memory.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/

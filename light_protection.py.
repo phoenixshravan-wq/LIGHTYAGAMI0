@@ -1,0 +1,21 @@
+
+import time
+
+last_replies = {}
+COOLDOWN_SECONDS = 30
+
+
+def can_reply(chat_id):
+    now = time.time()
+
+    previous = last_replies.get(chat_id, 0)
+
+    if now - previous < COOLDOWN_SECONDS:
+        return False
+
+    last_replies[chat_id] = now
+    return True
+
+
+def reset_cooldown(chat_id):
+    last_replies.pop(chat_id, None)
